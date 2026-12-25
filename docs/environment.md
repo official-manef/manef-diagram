@@ -4,6 +4,12 @@ A clean clone runs without credentials. Copy `.env.example` to `.env.local` only
 configuring a capability. Frontend hosting, Convex deployments and infrastructure tools
 have separate environments. No secret belongs in a `PUBLIC_` variable or loader result.
 
+## Optional Rust health service
+
+The only consumer of `RUST_API_URL` is the SvelteKit handler for `GET /api/backend/health`.
+Use an HTTPS origin or a loopback HTTP origin. Omit the setting to keep the service
+disabled. See [the starter guide](rust-starter.md) for local verification.
+
 ## Public settings
 
 | Setting                           | Default | Actual consumer                                                                                                                                    |

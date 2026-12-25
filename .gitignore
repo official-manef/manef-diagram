@@ -33,3 +33,6 @@ coverage
 
 # Local MSO runtime state — never commit
 .mso/
+
+# Cargo output for the isolated starter health service
+/backend/target/

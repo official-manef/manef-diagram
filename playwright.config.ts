@@ -12,6 +12,7 @@ export default defineConfig({
 	webServer: {
 		env: {
 			AUTH_ENABLED: 'false',
+			RUST_API_URL: '',
 			AI_ENABLED: 'false',
 			MCP_CLIENT_ENABLED: 'false',
 			MCP_SERVER_ENABLED: 'false',

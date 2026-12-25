@@ -8,19 +8,42 @@
 
 <PublicFrame>
 	<main class="public-main">
-		<section class="hero">
+		<section class="hero map-intro">
 			<div>
 				<p class="eyebrow">MANEF / Architecture workspace</p>
 				<h1>Manef Diagram</h1>
 				<p class="lead">
-					Map services, explore dependencies, and open component diagrams in one interactive
-					workspace. Start with the public MANEF map, then edit or import your own graph.
+					Follow a service to see what it connects to. Explore the public map, edit a component or
+					import your own graph.
 				</p>
-				<div class="row" style="margin-top: 22px">
+				<div class="row map-actions">
 					<a class="btn primary" href={resolve('app')}>Start mapping</a>
 					<a class="btn" href={resolve('guide')}>Read the guide</a>
 				</div>
 			</div>
+
+			<fieldset class="branch-map">
+				<legend>Trace a connection</legend>
+				<div class="map-plot">
+					<p class="map-origin"><small>Product domain</small><b>manef.dev</b></p>
+					<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+						<path d="M0 50 C54 50 46 25 100 25" />
+						<path d="M0 50 C54 50 46 75 100 75" />
+					</svg>
+					<label class="map-end">
+						<input type="radio" name="public-route" value="context" checked />
+						<span><small>Context graph</small><b>diagram.manef.dev</b></span>
+					</label>
+					<label class="map-end">
+						<input type="radio" name="public-route" value="shell" />
+						<span><small>Shell</small><b>mso.manef.dev</b></span>
+					</label>
+				</div>
+				<div class="trace-result" aria-live="polite">
+					<p class="path-context">Diagram maps dependencies between services.</p>
+					<p class="path-shell">MSO opens a desktop with apps and system tools.</p>
+				</div>
+			</fieldset>
 		</section>
 		<section class="public-section">
 			<p class="eyebrow">Inside Diagram</p>
@@ -47,7 +70,7 @@
 				a configured account; the public map works without signing in.
 			</p>
 			<p style="margin-top: 18px">
-				Looking for MSO and the other MANEF products? <a href="https://manef.dev/#products"
+				Looking for MSO and the other MANEF products? <a href="https://manef.dev/#produk"
 					>Explore the MANEF ecosystem ↗</a
 				>.
 			</p>
