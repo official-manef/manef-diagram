@@ -96,7 +96,10 @@ Do not duplicate version pins, menus, brand constants or provider checks in othe
 Ordinary feature-local copy stays local; sharing configuration does not require turning
 every value into a global option. Indexing needs `PUBLIC_SEO_INDEXABLE=true` and an
 explicit origin; preview sites and demo app routes remain noindex. Metadata and crawler
-documents share the SEO settings in `src/lib/config/metadata.ts`.
+documents share the SEO settings in `src/lib/config/metadata.ts`. Structured data is
+limited to successful, indexable pages on the configured Diagram origin at `/`,
+`/products`, `/guide` and `/audit`. The graph uses public labels only, independent
+of query parameters, graph documents and session data.
 
 The landing, directory, guide, audit, editor and app chrome consume the same semantic
 light/dark tokens and theme preference. Legacy editor theme names are compatibility

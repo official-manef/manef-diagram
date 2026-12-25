@@ -5,7 +5,7 @@
 	import { siteLinks } from '#lib/config/navigation.js';
 	import { appConfig } from '#lib/config/app.js';
 	import { assets, assetMimeType } from '../../assets.config';
-	import { pageMetadata, pageIndexable, seoSettings } from '#lib/config/metadata.js';
+	import { diagramSchema, pageMetadata, pageIndexable, seoSettings } from '#lib/config/metadata.js';
 	import { page } from '$app/state';
 	import {
 		PUBLIC_CONVEX_URL,
@@ -40,6 +40,9 @@
 		PUBLIC_BING_SITE_VERIFICATION,
 		PUBLIC_TWITTER_SITE
 	});
+	const schema = $derived(
+		page.error ? undefined : diagramSchema(seo, page.url.pathname, page.data.meta, page.status)
+	);
 	const metadata = $derived(
 		pageMetadata(
 			page.error ? { title: `${page.status}` } : page.data.meta,
@@ -51,6 +54,9 @@
 
 <svelte:head>
 	<title>{metadata.title}</title>
+	{#if schema}
+		<svelte:element this={"script"} type="application/ld+json">{schema}</svelte:element>
+	{/if}
 	<meta name="description" content={metadata.description} />
 	<link rel="icon" type={assetMimeType(assets.favicon.path)} href={assets.favicon.path} />
 	<link rel="apple-touch-icon" href={assets.appleIcon.path} />

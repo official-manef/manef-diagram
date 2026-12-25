@@ -1,4 +1,4 @@
-import { publicNavigation } from './navigation';
+import { publicNavigation, siteLinks } from './navigation';
 import { appConfig } from './app';
 import { assets } from '../../../assets.config';
 
@@ -65,6 +65,65 @@ export function pageIndexable(
 	status = 200
 ) {
 	return seo.indexable && status >= 200 && status < 300 && meta?.indexable !== false;
+}
+
+const diagramPageNames = {
+	'/': 'Manef Diagram',
+	'/products': 'Products and proposed surfaces',
+	'/guide': 'Manef Diagram guide',
+	'/audit': 'Implementation audit (3 Oct 2026 snapshot)'
+} as const;
+
+export function diagramSchemaPath(
+	seo: ReturnType<typeof seoSettings>,
+	pathname: string,
+	meta: App.PageData['meta'],
+	status: number
+) {
+	if (
+		status !== 200 ||
+		seo.origin !== siteLinks.origin ||
+		!pageIndexable(seo, meta, status) ||
+		!Object.hasOwn(diagramPageNames, pathname)
+	)
+		return;
+	return pathname as keyof typeof diagramPageNames;
+}
+
+export function diagramSchema(
+	seo: ReturnType<typeof seoSettings>,
+	pathname: string,
+	meta: App.PageData['meta'],
+	status: number
+) {
+	const path = diagramSchemaPath(seo, pathname, meta, status);
+	if (!path) return;
+	const site = `${seo.origin}/`;
+	const url = `${seo.origin}${path}`;
+	// Only publish fixed public labels. Route data is used solely for the indexing decision.
+	const graph = {
+		'@context': 'https://schema.org',
+		'@graph': [
+			{
+				'@type': 'WebSite',
+				'@id': `${site}#website`,
+				url: site,
+				name: appConfig.name,
+				alternateName: diagramPageNames['/'],
+				inLanguage: appConfig.locale
+			},
+			{
+				'@type': 'WebPage',
+				'@id': `${url}#webpage`,
+				url,
+				name: diagramPageNames[path],
+				inLanguage: appConfig.locale,
+				isPartOf: { '@id': `${site}#website` }
+			}
+		]
+	};
+	// Script data does not decode HTML entities during SSR.
+	return JSON.stringify(graph).replaceAll('<', '\\u003c').replaceAll('&', '\\u0026');
 }
 
 export function robotsDocument(seo: ReturnType<typeof seoSettings>) {
