@@ -97,8 +97,8 @@ test.each([
 				'@type': 'WebSite',
 				'@id': site + '#website',
 				url: site,
-				name: 'Manef Diagram',
-				alternateName: appConfig.name,
+				name: appConfig.name,
+				alternateName: 'Manef Diagram',
 				inLanguage: 'en'
 			},
 			{

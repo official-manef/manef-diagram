@@ -108,8 +108,8 @@ export function diagramSchema(
 				'@type': 'WebSite',
 				'@id': `${site}#website`,
 				url: site,
-				name: diagramPageNames['/'],
-				alternateName: appConfig.name,
+				name: appConfig.name,
+				alternateName: diagramPageNames['/'],
 				inLanguage: appConfig.locale
 			},
 			{
