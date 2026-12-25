@@ -52,6 +52,14 @@ by email. Private ownership uses the verified issuer and subject. The client, qu
 rejects an expected identity that differs from the cookie owner. Hosted login, backend
 JWT configuration, and real production consent are separate acceptance gates.
 
+## Optional Rust profile
+
+The isolated starter crate in `backend/` owns the Axum health contract. Its only
+product entry point is `GET /api/backend/health` through `src/lib/server/backend/health.ts`.
+The server reads a private origin, forwards no user credentials and returns only
+service metadata. All existing graph, embed, authentication and Convex contracts remain
+in effect. See [the starter guide](docs/rust-starter.md).
+
 ## Current baseline
 
 - One SvelteKit app uses Svelte 5 Runes and Bun. `bun.lock` is the only package lockfile.

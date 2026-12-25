@@ -11,6 +11,7 @@ export const variables = defineEnvVars({
 	PUBLIC_GOOGLE_SITE_VERIFICATION: { public: true, schema: (input) => input ?? '' },
 	PUBLIC_BING_SITE_VERIFICATION: { public: true, schema: (input) => input ?? '' },
 	PUBLIC_TWITTER_SITE: { public: true, schema: (input) => input ?? '' },
+	RUST_API_URL: { schema: (input) => input ?? '' },
 	AI_ENABLED: { schema: (input) => input ?? '' },
 	AI_MODELS_JSON: { schema: (input) => input ?? '' },
 	MCP_CLIENT_ENABLED: { schema: (input) => input ?? '' },

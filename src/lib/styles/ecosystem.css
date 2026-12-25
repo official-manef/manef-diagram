@@ -750,3 +750,237 @@
 		min-height: 0;
 	}
 }
+
+/* Public map excerpt. Only the public landing page uses these controls. */
+.eco.studio.landing .map-intro {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.13fr);
+	align-items: center;
+	min-height: 0;
+	gap: clamp(32px, 5vw, 88px);
+	padding-block: clamp(56px, 8.5vw, 140px);
+}
+.eco.studio.landing .map-intro h1 {
+	font-size: clamp(72px, 8vw, 124px);
+	line-height: 0.95;
+	letter-spacing: -0.078em;
+	margin: 24px 0;
+}
+.eco.studio.landing .map-intro .lead {
+	font-size: clamp(16px, 1.28vw, 21px);
+	line-height: 1.55;
+	max-width: 42ch;
+}
+.eco.landing .map-actions {
+	margin-block-start: 24px;
+	flex-wrap: wrap;
+}
+.eco.landing .branch-map {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	color: var(--ink);
+}
+.eco.landing .branch-map legend {
+	width: 100%;
+	font-size: 16px;
+	font-weight: 600;
+	padding-block-end: 14px;
+}
+.eco.landing .map-plot {
+	display: grid;
+	position: relative;
+	grid-template-columns: 35% 14% 51%;
+	grid-template-rows: repeat(2, minmax(92px, 1fr));
+	align-items: center;
+	border-block: 1px solid var(--ink);
+	padding-block: clamp(18px, 3vw, 52px);
+	background: var(--surface);
+}
+.eco.landing .map-plot svg {
+	width: 100%;
+	height: 100%;
+	grid-row: span 2;
+	overflow: visible;
+	fill: none;
+	stroke: var(--muted);
+}
+.eco.landing .map-plot path {
+	vector-effect: non-scaling-stroke;
+}
+.eco.landing .map-origin,
+.eco.landing .map-end {
+	min-height: 70px;
+	padding: 12px clamp(8px, 1.15vw, 22px);
+	font-size: clamp(14px, 1.15vw, 18px);
+	line-height: 1.3;
+	letter-spacing: -0.03em;
+	overflow-wrap: anywhere;
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+}
+.eco.landing .map-origin {
+	grid-row: span 2;
+	background: var(--ink);
+	color: var(--bg);
+}
+.eco.landing .map-plot small {
+	display: block;
+	font-weight: 500;
+	font-size: 12px;
+	letter-spacing: 0;
+	margin-block-end: 5px;
+}
+.eco.landing .map-end {
+	border: 1px solid var(--line);
+	flex-direction: row;
+	align-items: center;
+	justify-content: start;
+	gap: 10px;
+	background: var(--bg);
+	cursor: pointer;
+}
+.eco.landing .map-end input {
+	margin: 0;
+	width: 16px;
+	height: 16px;
+	flex: none;
+	accent-color: var(--ink);
+}
+.eco.landing .map-end:has(:checked) {
+	border-color: var(--ink);
+	box-shadow: inset 3px 0 var(--ink);
+}
+.eco.landing .map-end:focus-within {
+	outline: 2px solid var(--ink);
+	outline-offset: 3px;
+}
+.eco.landing .map-end:hover {
+	border-color: var(--ink);
+}
+.eco.landing .branch-map:has([value='context']:checked) path:first-child,
+.eco.landing .branch-map:has([value='shell']:checked) path:last-child {
+	stroke-width: 3;
+	stroke: var(--ink);
+}
+.eco.landing .trace-result {
+	min-height: 4.5em;
+	padding-block-start: 14px;
+	color: var(--muted);
+	font-size: 14px;
+}
+.eco.landing .branch-map:has([value='shell']:checked) .path-context,
+.eco.landing .branch-map:has([value='context']:checked) .path-shell {
+	display: none;
+}
+.eco.studio.landing .map-intro + .public-section .grid4 {
+	grid-template-columns: 1fr;
+	counter-reset: feature;
+	gap: 0;
+	border-top: 1px solid var(--line);
+}
+.eco.studio.landing .map-intro + .public-section .grid4 .card {
+	display: flex;
+	align-items: baseline;
+	gap: 6%;
+	padding: 18px 0;
+	min-height: auto;
+	border: 0;
+	border-bottom: 1px solid var(--line);
+	counter-increment: feature;
+}
+.eco.studio.landing .map-intro + .public-section .grid4 .card::before {
+	content: counter(feature, decimal-leading-zero);
+	font: 500 13px var(--font-mono);
+	color: var(--muted);
+}
+.eco.studio.landing .map-intro + .public-section .grid4 .card h3 {
+	font-size: clamp(18px, 2vw, 32px);
+}
+@media (prefers-reduced-motion: no-preference) {
+	.eco.landing .map-plot path {
+		transition:
+			stroke-width 180ms ease,
+			stroke 180ms ease;
+	}
+}
+.eco.studio.landing:has(.map-intro) .public-nav a {
+	display: inline-flex;
+	min-height: 44px;
+	min-width: 44px;
+	align-items: center;
+}
+@media (max-width: 960px) {
+	.eco.studio.landing .map-intro {
+		grid-template-columns: 1fr;
+		padding-block: 36px 26px;
+		gap: 32px;
+	}
+	.eco.studio.landing .map-intro h1 {
+		font-size: clamp(44px, 11vw, 78px);
+		margin-block: 14px;
+		letter-spacing: -0.065em;
+	}
+	.eco.studio.landing:has(.map-intro) .public-header {
+		display: flex;
+		height: auto;
+		flex-wrap: wrap;
+		gap: 0 14px;
+		padding-block: 6px 8px;
+	}
+	.eco.studio.landing:has(.map-intro) .public-header .row {
+		flex-wrap: wrap;
+		gap: 5px;
+	}
+	.eco.studio.landing:has(.map-intro) .public-header .btn,
+	.eco.studio.landing .map-actions .btn {
+		min-height: 44px;
+		padding: 8px;
+		font-size: 12px;
+	}
+	.eco.studio.landing:has(.map-intro) .public-nav {
+		width: auto;
+		flex-wrap: wrap;
+		overflow: visible;
+		gap: 0 10px;
+		font-size: 12px;
+	}
+}
+@media (max-width: 520px) {
+	.eco.landing .map-plot {
+		grid-template-columns: 32% 10% 58%;
+		padding-block: 8px;
+	}
+	.eco.landing .map-end {
+		gap: 6px;
+		font-size: 13px;
+		padding: 8px;
+	}
+	.eco.landing .map-origin {
+		font-size: 13px;
+	}
+	.eco.studio.landing .map-actions {
+		gap: 8px;
+		margin-block-start: 18px;
+	}
+	.eco.studio.landing .map-actions .btn {
+		flex: 1;
+	}
+}
+@media (max-width: 359px) {
+	.eco.studio.landing:has(.map-intro) .public-header {
+		padding-inline: 12px;
+	}
+	.eco.studio.landing:has(.map-intro) .public-nav {
+		column-gap: 2px;
+	}
+	.eco.studio.landing:has(.map-intro) .public-nav a {
+		justify-content: center;
+	}
+	.eco.studio.landing:has(.map-intro) .public-header .btn {
+		padding-inline: 6px;
+		min-width: 44px;
+	}
+}

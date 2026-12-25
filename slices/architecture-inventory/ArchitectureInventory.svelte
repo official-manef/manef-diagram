@@ -2163,7 +2163,7 @@
 											tabindex="-1"
 											id={`diagram-kind-${kind.id}`}
 											aria-selected={diagramPreview?.kind === kind.id}
-											onpointerenter={(event) => {
+											onpointermove={(event) => {
 												if (event.pointerType !== 'mouse') return;
 												clearTimeout(hoverPreviewTimer);
 												const index = pickerKinds.findIndex((item) => item.id === kind.id);
