@@ -984,3 +984,13 @@
 		min-width: 44px;
 	}
 }
+
+.eco .public-footer {
+	flex-wrap: wrap;
+}
+.eco .public-footer-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 20px;
+	overflow-wrap: anywhere;
+}

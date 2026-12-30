@@ -9,7 +9,7 @@ Read [the asset workflow](assets.md) first. Approve one mark, then reuse it for 
 - Canvas: 64 × 64
 - Status: placeholder
 
-Create a distinctive simple brand mark for MANEF Architecture. Legible at 16px. Flat vector geometry, no text, no fine details. Use #171717. Transparent background.
+Create a distinctive simple brand mark for Manef Diagram. Legible at 16px. Flat vector geometry, no text, no fine details. Use #171717. Transparent background.
 
 ## logo
 
@@ -17,7 +17,7 @@ Create a distinctive simple brand mark for MANEF Architecture. Legible at 16px. 
 - Canvas: 64 × 64
 - Status: placeholder
 
-Use the approved favicon mark for MANEF Architecture as the logo symbol. Preserve its exact geometry and colors. Transparent background; no invented wordmark.
+Use the approved favicon mark for Manef Diagram as the logo symbol. Preserve its exact geometry and colors. Transparent background; no invented wordmark.
 
 ## appleIcon
 
@@ -25,7 +25,7 @@ Use the approved favicon mark for MANEF Architecture as the logo symbol. Preserv
 - Canvas: 180 × 180
 - Status: placeholder
 
-Adapt the approved MANEF Architecture mark to an opaque square icon. Keep generous padding. No rounded outer corners baked into the image.
+Adapt the approved Manef Diagram mark to an opaque square icon. Keep generous padding. No rounded outer corners baked into the image.
 
 ## appIcon
 
@@ -33,7 +33,7 @@ Adapt the approved MANEF Architecture mark to an opaque square icon. Keep genero
 - Canvas: 192 × 192
 - Status: placeholder
 
-Export the approved MANEF Architecture app icon on an opaque background. Same mark and palette as appleIcon.
+Export the approved Manef Diagram app icon on an opaque background. Same mark and palette as appleIcon.
 
 ## maskableIcon
 
@@ -41,7 +41,7 @@ Export the approved MANEF Architecture app icon on an opaque background. Same ma
 - Canvas: 512 × 512
 - Status: placeholder
 
-Create a maskable variant of the approved MANEF Architecture app icon. Essential artwork must fit inside the central circle with radius 40% of the canvas.
+Create a maskable variant of the approved Manef Diagram app icon. Essential artwork must fit inside the central circle with radius 40% of the canvas.
 
 ## socialImage
 
@@ -49,7 +49,7 @@ Create a maskable variant of the approved MANEF Architecture app icon. Essential
 - Canvas: 1200 × 630
 - Status: placeholder
 
-Create a social sharing illustration for MANEF Architecture: Explore the public MANEF service architecture and its connected inventory.. Follow the approved brand mark and #171717 palette. Leave safe margins and room for the title. Do not generate text; overlay the exact app name with typography in a design tool after generation.
+Create a social sharing illustration for Manef Diagram: Explore, edit, and share interactive architecture maps of services and their dependencies.. Follow the approved brand mark and #171717 palette. Leave safe margins and room for the title. Do not generate text; overlay the exact app name with typography in a design tool after generation.
 
 ## hero
 
@@ -57,7 +57,7 @@ Create a social sharing illustration for MANEF Architecture: Explore the public 
 - Canvas: 1600 × 900
 - Status: placeholder
 
-Create a product hero illustration for MANEF Architecture: Explore the public MANEF service architecture and its connected inventory.. Show only capabilities approved in the PRD. Use the approved visual direction and #171717 accent. No fake product screenshots, statistics, testimonials, logos, or text.
+Create a product hero illustration for Manef Diagram: Explore, edit, and share interactive architecture maps of services and their dependencies.. Show only capabilities approved in the PRD. Use the approved visual direction and #171717 accent. No fake product screenshots, statistics, testimonials, logos, or text.
 
 ## emptyState
 
@@ -65,4 +65,4 @@ Create a product hero illustration for MANEF Architecture: Explore the public MA
 - Canvas: 480 × 320
 - Status: placeholder
 
-Create a quiet empty-state illustration for MANEF Architecture. Clear at small sizes, restrained #171717 accent, transparent background, no text or implied error. Match the hero illustration style.
+Create a quiet empty-state illustration for Manef Diagram. Clear at small sizes, restrained #171717 accent, transparent background, no text or implied error. Match the hero illustration style.

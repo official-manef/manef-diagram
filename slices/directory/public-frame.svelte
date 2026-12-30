@@ -59,7 +59,11 @@
 	</header>
 	{@render children()}
 	<footer class="public-footer">
-		<span>Manef Diagram · Architecture maps. The ecosystem workspace lives at MANEF.</span>
-		<a href={siteLinks.ecosystemOrigin} rel="external">MANEF ecosystem ↗</a>
+		<span>Manef Diagram is built by Manef, a team based in Jakarta.</span>
+		<nav class="public-footer-links" aria-label="About and contact">
+			<a href={siteLinks.ecosystemOrigin} rel="external">MANEF ecosystem ↗</a>
+			<a href="https://manef.dev/about" rel="external">About Manef</a>
+			<a href="mailto:official@manef.dev">Contact: official@manef.dev</a>
+		</nav>
 	</footer>
 </div>

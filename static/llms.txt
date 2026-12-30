@@ -1,0 +1,21 @@
+# Manef Diagram
+
+> Manef Diagram is an interactive architecture and service dependency mapping tool by Manef, built for engineers and AI assistants.
+
+Visitors can explore the public map without signing in, edit or import a custom graph, and export JSON to share a portable view. Backend storage requires a configured account.
+
+## Public pages
+
+- [Home](https://diagram.manef.dev/): Overview of Manef Diagram.
+- [Public map](https://diagram.manef.dev/app): Explore services and trace their connections.
+- [Map directory](https://diagram.manef.dev/products): Manef products and proposed surfaces, labeled by what is actually shipped.
+- [Guide](https://diagram.manef.dev/guide): How to create, import, and share architecture maps.
+- [MCP guide](https://diagram.manef.dev/guide?section=mcp): How to connect an AI assistant to the read-only MCP graph tools, which require a token.
+- [Audit](https://diagram.manef.dev/audit): Implementation audit snapshot from 3 October 2026.
+- [Sitemap](https://diagram.manef.dev/sitemap.xml)
+
+## About and contact
+
+- [About Manef](https://manef.dev/about): The Jakarta-based team behind Manef Diagram.
+- [Manef](https://manef.dev): Other Manef products.
+- Contact: official@manef.dev

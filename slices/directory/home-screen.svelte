@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import PublicFrame from './public-frame.svelte';
-	import McpConnection from './mcp-connection.svelte';
 	import { products } from './catalog';
 	const diagram = products.find((product) => product.id === 'diagram')!;
 </script>
@@ -10,7 +9,7 @@
 	<main class="public-main">
 		<section class="hero map-intro">
 			<div>
-				<p class="eyebrow">MANEF / Architecture workspace</p>
+				<p class="eyebrow">Manef Diagram / Architecture workspace</p>
 				<h1>Manef Diagram</h1>
 				<p class="lead">
 					Follow a service to see what it connects to. Explore the public map, edit a component or
@@ -57,7 +56,10 @@
 		<section class="public-section" id="mcp">
 			<p class="eyebrow">For AI assistants and developers</p>
 			<h2>Connect Diagram through MCP</h2>
-			<McpConnection />
+			<p class="lead">
+				Connect an AI assistant to Manef Diagram through MCP to explore the public map and trace
+				connections using read-only tools.
+			</p>
 			<p style="margin-top: 18px">
 				<a class="btn" href={resolve('guide?section=mcp')}>Read the MCP guide</a>
 			</p>
@@ -73,6 +75,14 @@
 				Looking for MSO and the other MANEF products? <a href="https://manef.dev/#produk"
 					>Explore the MANEF ecosystem ↗</a
 				>.
+			</p>
+		</section>
+		<section class="public-section" id="about">
+			<h2>About Manef Diagram</h2>
+			<p class="lead">
+				Manef Diagram is an interactive architecture mapping tool made by Manef in Jakarta. Read
+				<a href="https://manef.dev/about">about Manef and the team</a>, or contact us at
+				<a href="mailto:official@manef.dev">official@manef.dev</a>.
 			</p>
 		</section>
 	</main>

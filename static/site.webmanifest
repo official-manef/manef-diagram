@@ -1,7 +1,7 @@
 {
-  "name": "MANEF Architecture",
-  "short_name": "MANEF",
-  "description": "Explore the public MANEF service architecture and its connected inventory.",
+  "name": "Manef Diagram",
+  "short_name": "Manef Diagram",
+  "description": "Explore, edit, and share interactive architecture maps of services and their dependencies.",
   "lang": "en",
   "start_url": "/",
   "display": "standalone",
