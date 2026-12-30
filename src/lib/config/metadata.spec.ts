@@ -98,7 +98,7 @@ test.each([
 				'@id': site + '#website',
 				url: site,
 				name: appConfig.name,
-				alternateName: 'Manef Diagram',
+				alternateName: 'MANEF Architecture',
 				inLanguage: 'en'
 			},
 			{
@@ -108,6 +108,32 @@ test.each([
 				name,
 				inLanguage: 'en',
 				isPartOf: { '@id': site + '#website' }
+			},
+			{
+				'@type': 'Organization',
+				'@id': 'https://manef.dev/#organization',
+				name: 'Manef',
+				url: 'https://manef.dev',
+				email: 'official@manef.dev'
+			},
+			{
+				'@type': 'SoftwareApplication',
+				'@id': site + '#software',
+				name: appConfig.name,
+				alternateName: 'MANEF Architecture',
+				url: site,
+				description: appConfig.description,
+				applicationCategory: 'DeveloperApplication',
+				operatingSystem: 'Web',
+				inLanguage: appConfig.locale,
+				featureList: [
+					'Flow and graph editing',
+					'Component diagrams',
+					'Project, platform, and kind facets',
+					'Read-only MCP graph tools',
+					'Portable views'
+				],
+				publisher: { '@id': 'https://manef.dev/#organization' }
 			}
 		]
 	});

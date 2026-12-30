@@ -1987,7 +1987,7 @@
 />
 
 <svelte:head>
-	<title>MANEF Architecture</title>
+	<title>Manef Diagram</title>
 	<meta
 		name="description"
 		content="Explore and edit a reusable graph of MANEF products, infrastructure and modular features."
@@ -2006,7 +2006,7 @@
 		<div class="brand">
 			<a class="logo" href={resolve('/')} aria-label="Manef Diagram home">M</a>
 			<div>
-				<h1>MANEF Architecture</h1>
+				<h1>Manef Diagram</h1>
 				<small
 					>{diagramPath.length === 0
 						? 'public service map'

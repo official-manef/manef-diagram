@@ -1,11 +1,11 @@
 {
-  "fingerprint": "eb4bc46fb4eb634c8e92c02770a8ab8d88a752ed7da74f8021fae85e0c46aa78",
+  "fingerprint": "bf7cdefcec3bf04db6dadfea02f0ec1d3e424a32aa8650965945db091bd00c0e",
   "assets": {
     "favicon": {
-      "sha256": "78215e75c0f8e7f36431085c527dfdf1e5c385b3070acb1b33031f5fc925b891"
+      "sha256": "e0c2009e112857260063625abceb5134ca72ef9c8f1cc626f8e9c9ad456568ac"
     },
     "logo": {
-      "sha256": "78215e75c0f8e7f36431085c527dfdf1e5c385b3070acb1b33031f5fc925b891"
+      "sha256": "e0c2009e112857260063625abceb5134ca72ef9c8f1cc626f8e9c9ad456568ac"
     },
     "appleIcon": {
       "sha256": "23b435e79c132b697ae00cf7c065d5c491e8570b9156ed607b6b95b60499302d"
@@ -20,10 +20,10 @@
       "sha256": "fd4da43416108690b2364dba0cb5d019d99a3d0324be2512722247b4b3fe9a76"
     },
     "hero": {
-      "sha256": "ddbeb43ce46357cfd221c38261772327514f2a309135c4dbc220a03daed6ef90"
+      "sha256": "db9aee050f78366a001129d6a2ee94be9ff827591cd32a74c6789cc4af830114"
     },
     "emptyState": {
-      "sha256": "d9a3832317e830799e2ce00ca88816335718d6a53442d467a88ec0506218b0fa"
+      "sha256": "514fa434d6ff72ddfdbdf481b00518bfbb6a2e44ec6586a980b536f694660fff"
     }
   }
 }

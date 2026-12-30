@@ -4,7 +4,7 @@
 </script>
 
 <main class="error-page">
-	<p class="brand">MANEF Architecture</p>
+	<p class="brand">Manef Diagram</p>
 	<div class="panel">
 		<p class="text-sm font-medium text-muted-foreground">{page.status}</p>
 		<h1 class="text-2xl font-semibold">{page.error?.message ?? 'Something went wrong'}</h1>

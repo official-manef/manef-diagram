@@ -36,7 +36,7 @@ export const products: Product[] = [
 	},
 	{
 		id: 'diagram',
-		name: 'Diagram',
+		name: 'Manef Diagram',
 		eyebrow: 'CONNECT THE CONTEXT',
 		color: 'blue',
 		status: 'Source + deployment',
