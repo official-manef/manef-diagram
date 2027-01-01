@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import PublicFrame from './public-frame.svelte';
+	import McpConnection from './mcp-connection.svelte';
 	import { products } from './catalog';
 	const diagram = products.find((product) => product.id === 'diagram')!;
 </script>
@@ -56,10 +57,7 @@
 		<section class="public-section" id="mcp">
 			<p class="eyebrow">For AI assistants and developers</p>
 			<h2>Connect Diagram through MCP</h2>
-			<p class="lead">
-				Connect an AI assistant to Manef Diagram through MCP to explore the public map and trace
-				connections using read-only tools.
-			</p>
+			<McpConnection />
 			<p style="margin-top: 18px">
 				<a class="btn" href={resolve('guide?section=mcp')}>Read the MCP guide</a>
 			</p>
